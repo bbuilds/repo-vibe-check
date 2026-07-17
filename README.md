@@ -1,7 +1,7 @@
 # repo-vibe-check
 
 A Claude skill that runs a **structural survey** of any git repository and generates a
-standalone HTML diagnostic report — before you read a single line of code.
+standalone HTML diagnostic report. A visual story of the `git log` if you will.
 
 Git history is the building's maintenance log. This skill reads it and files a
 surveyor's report: where the load-bearing files are, where the foundation is cracking,
@@ -46,6 +46,8 @@ under Settings → Skills.
 
 ## Use
 
+Note: I run this on Sonnet and have had zero compliants. This doesn't need to be run on some beefy model but I didn't wanna lock it down the the skill. 
+
 From inside any repository:
 
 ```
@@ -61,7 +63,7 @@ Or point it at another repo without leaving your session:
 Or just ask naturally: *"vibe-check this codebase"*, *"where should I start reading
 this repo?"*, *"give me a health report on this project."*
 
-Claude runs the bundled collection script (read-only — it never touches your working
+Claude (or any LLM) runs the bundled collection script (read-only — it never touches your working
 tree), reads the consolidated diagnostics, assigns a letter grade, and writes
 `repo-survey.html` to the repo root.
 

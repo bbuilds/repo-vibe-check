@@ -1,6 +1,7 @@
 ---
 name: repo-vibe-check
-description: Run a structural survey of a git repository and generate a standalone HTML diagnostic report — churn hotspots, bug clusters, bus factor, commit velocity, firefighting patterns, and a recommended reading order. Accepts an optional path argument to survey a repo other than the current one (/repo-vibe-check ~/code/some-repo). Use whenever the user invokes /repo-vibe-check, asks to vibe-check, audit, survey, diagnose, or assess a codebase or repo, asks "where should I start reading this code", mentions onboarding onto an unfamiliar or legacy codebase, or wants a codebase health report — even if they don't say "report" explicitly.
+description: Run a structural survey of a git repository and generate a standalone HTML diagnostic report, a visual story of git log. Accepts an optional path argument to survey a repo other than the current one (/repo-vibe-check ~/code/some-repo). Use whenever the user invokes /repo-vibe-check, asks to vibe-check, audit, survey, diagnose, or assess a codebase or repo, asks "where should I start reading this code", mentions onboarding onto an unfamiliar or legacy codebase, or wants a codebase health report — even if they don't say "report" explicitly.
+allowed-tools: Bash, Read, Write, Glob
 ---
 
 # repo-vibe-check
@@ -58,9 +59,9 @@ history as truth.
 Interpretation guidance — this is where you add value beyond the raw numbers:
 
 - **Churn**: high churn alone is not bad; it may just be active development. High churn
-  + high bug-fix count is the trouble signal — the DANGER ZONE section of the data file
-  is that join, precomputed. Note that this is absolute churn, not normalized by file
-  size (relative churn predicts defects better — flag this caveat in the report).
+  - high bug-fix count is the trouble signal — the DANGER ZONE section of the data file
+    is that join, precomputed. Note that this is absolute churn, not normalized by file
+    size (relative churn predicts defects better — flag this caveat in the report).
 - **Bus factor**: precomputed as contributors needed to reach 50% of commits, at both
   the all-time and 6-month horizons. Check whether the top all-time contributors carry
   GHOST flags. A dominant contributor who has gone quiet is a critical finding, not a
