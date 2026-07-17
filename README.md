@@ -90,4 +90,4 @@ MIT — see [LICENSE](LICENSE).
 
 ---
 
-Built by [Branden Builds](https://brandenbuilds.com) — where brand, story, and code converge.
+Built by [Branden Builds](https://brandenbuilds.com) — where storytelling and code converge.
